@@ -2,34 +2,190 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <title>My Project</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Duck Season — Classic Arcade Homage</title>
   <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
     body {
-      background-color: #11161d;
-      color: #e6edf3;
-      font-family: Verdana, sans-serif;
-      max-width: 760px;
-      margin: 40px auto;
-      padding: 20px;
-      line-height: 1.6;
+      background: #e6d7b8;
+      color: #241b12;
+      font-family: Georgia, "Times New Roman", serif;
+      line-height: 1.55;
+      padding: 24px 12px;
     }
-    h1 { color: #58a6ff; border-bottom: 1px solid #30363d; padding-bottom: 10px; }
-    a { color: #58a6ff; }
-    .box { background: #161b22; border: 1px solid #30363d; padding: 16px; margin-top: 20px; }
+    .magazine {
+      max-width: 860px;
+      margin: 0 auto;
+      background: #f5ebd6;
+      border: 3px solid #3b2b1d;
+      box-shadow: 6px 6px 0 #3b2b1d;
+    }
+    .masthead {
+      background: #2d4a2b;
+      color: #f5ebd6;
+      padding: 18px 22px;
+      border-bottom: 3px solid #3b2b1d;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+    .masthead h1 {
+      font-family: Impact, "Arial Black", sans-serif;
+      font-size: 2.3rem;
+      letter-spacing: 2px;
+      color: #f2a638;
+      text-shadow: 2px 2px 0 #1b2419;
+    }
+    .badge {
+      background: #d9621f;
+      color: #fff8ea;
+      font-family: Verdana, sans-serif;
+      font-size: 0.75rem;
+      font-weight: bold;
+      padding: 6px 10px;
+      border: 2px solid #1b2419;
+      text-transform: uppercase;
+    }
+    .hero img, .vista img, .closing img {
+      width: 100%;
+      display: block;
+      image-rendering: pixelated;
+      border-bottom: 3px solid #3b2b1d;
+    }
+    .caption {
+      background: #e3d1ae;
+      font-family: Verdana, sans-serif;
+      font-size: 0.78rem;
+      padding: 7px 14px;
+      border-bottom: 3px solid #3b2b1d;
+      color: #3b2b1d;
+    }
+    .spread {
+      display: grid;
+      grid-template-columns: 1.55fr 1fr;
+      gap: 20px;
+      padding: 22px;
+    }
+    @media (max-width: 680px) { .spread { grid-template-columns: 1fr; } }
+    h2 {
+      font-family: Verdana, sans-serif;
+      font-size: 1.05rem;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      background: #d9621f;
+      color: #fff8ea;
+      padding: 6px 10px;
+      border: 2px solid #3b2b1d;
+      margin-bottom: 12px;
+    }
+    p { margin-bottom: 12px; font-size: 0.98rem; }
+    .sidebar {
+      background: #ead9b7;
+      border: 2px solid #3b2b1d;
+      padding: 14px;
+    }
+    .sidebar h2 { background: #2c5e7a; }
+    .duck-list { list-style: none; }
+    .duck-list li {
+      padding: 8px 0;
+      border-bottom: 1px dashed #7a6248;
+      font-size: 0.9rem;
+    }
+    .duck-list li:last-child { border-bottom: none; }
+    .tag {
+      display: inline-block;
+      font-family: Verdana, sans-serif;
+      font-size: 0.72rem;
+      font-weight: bold;
+      padding: 2px 6px;
+      color: #fff;
+      border: 1px solid #241b12;
+      margin-right: 6px;
+    }
+    .brown { background: #7a4b2a; }
+    .red { background: #b83227; }
+    .blue { background: #2c5e7a; }
+    .gold { background: #c88a1e; color: #1f1608; }
+    .grouse-box {
+      margin-top: 12px;
+      background: #f7e3a1;
+      border: 2px solid #8a5a10;
+      padding: 10px;
+      font-size: 0.88rem;
+    }
+    .vista { border-top: 3px solid #3b2b1d; }
+    .footer {
+      background: #2d4a2b;
+      color: #f5ebd6;
+      padding: 14px 22px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 10px;
+      font-family: Verdana, sans-serif;
+      font-size: 0.82rem;
+    }
+    .footer a {
+      background: #f2a638;
+      color: #1f1608;
+      text-decoration: none;
+      font-weight: bold;
+      padding: 7px 14px;
+      border: 2px solid #1b2419;
+    }
   </style>
 </head>
 <body>
-  <h1>Project Title</h1>
-  <p>A short description of what this project is and how it works.</p>
+  <div class="magazine">
+    <div class="masthead">
+      <h1>DUCK SEASON</h1>
+      <span class="badge">Classic Arcade Homage</span>
+    </div>
 
-  <div class="box">
-    <h2>Features</h2>
-    <ul>
-      <li>Feature one</li>
-      <li>Feature two</li>
-    </ul>
+    <div class="hero">
+      <img src="start.png" alt="Duck Season sunset marsh title artwork">
+      <div class="caption">DUSK OVER THE MARSH — Inspired by the 1984 NES classic, rebuilt for modern desktops.</div>
+    </div>
+
+    <div class="spread">
+      <div>
+        <h2>The Hunt Returns</h2>
+        <p><strong>Duck Season</strong> is a faithful pixel-art homage to the original NES <em>Duck Hunt</em>, capturing the crisp timing, tension, and charm of classic light-gun arcade cabinets.</p>
+        <p>Unlike traditional gallery shooters where every target climbs straight toward the top edge or dives back to the water, each flock in <em>Duck Season</em> reads the sky differently—forcing players to track shifting angles, manage three-shot shells, and earn their place on the Top Hunters board.</p>
+        <p>Built with selectable crosshairs, V-Sync, borderless display support, and independent music and SFX controls, it brings retro marsh hunting straight to the PC.</p>
+      </div>
+
+      <aside class="sidebar">
+        <h2>Field Guide: Targets</h2>
+        <ul class="duck-list">
+          <li><span class="tag brown">BROWN</span> <strong>Marsh Mallard:</strong> Classic flight lines across the reeds and open sky.</li>
+          <li><span class="tag red">RED</span> <strong>Red Diver:</strong> Breaks convention with sharp, unpredictable directional goals.</li>
+          <li><span class="tag blue">BLUE</span> <strong>Blue Teal:</strong> Cuts fast cross-screen vectors rather than simply climbing upward.</li>
+          <li><span class="tag gold">RARE</span> <strong>Golden Grouse:</strong> Elusive high-speed prize worth major bonus points and bragging rights.</li>
+        </ul>
+        <div class="grouse-box">
+          <strong>HUNTER'S TIP:</strong> Don't waste your last shell on a standard mallard if a Golden Grouse breaks cover at sunset.
+        </div>
+      </aside>
+    </div>
+
+    <div class="vista">
+      <img src="background.png" alt="Duck Season marsh hunting stage">
+      <div class="caption">THE HUNTING GROUNDS — Keep an eye on the treeline and cattails as targets launch across the horizon.</div>
+    </div>
+
+    <div class="closing">
+      <img src="end.png" alt="Hunting hound with retrieved mallards at sunset">
+      <div class="caption">END OF THE ROUND — A good hound always respects a clean shot.</div>
+    </div>
+
+    <div class="footer">
+      <span>DUCK SEASON &bull; OPEN SOURCE PC ARCADE</span>
+      <a href="./">VIEW REPOSITORY FILES</a>
+    </div>
   </div>
-
-  <p><a href="https://github.com">View Source Files</a></p>
 </body>
 </html>
